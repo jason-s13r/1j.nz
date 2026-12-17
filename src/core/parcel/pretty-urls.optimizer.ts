@@ -6,6 +6,7 @@ export default new Optimizer({
     let code = contents.toString();
     code = code.replace(/href="([^"]*)\/page\/1\/index\.html"/g, 'href="$1/"');
     code = code.replace(/href="([^"]*)\/index\.html"/g, 'href="$1/"');
+    code = code.replace(/href="([^"]*)\.html"/g, 'href="$1/"');
     return { contents: Buffer.from(code) };
   }
 });
