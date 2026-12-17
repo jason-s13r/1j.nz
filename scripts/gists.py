@@ -36,7 +36,9 @@ def main():
 		description = gist.get('description')
 		html_url = gist.get('html_url')
 		titles = list(files.keys())
-		title = titles[0].strip(".md")
+		title = titles[0]
+		if ".md" == title[-3:]:
+			title = title[:-3]
 		print(f"GIST {gist_id} {title}")
 		tags = set(["gists"])
 		sections = []
