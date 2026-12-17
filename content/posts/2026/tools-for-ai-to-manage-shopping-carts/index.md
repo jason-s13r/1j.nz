@@ -1,7 +1,7 @@
 ---
 title: "Tools for AI to Manage Shopping Carts"
 date: 2026-09-18T00:59:21+00:00
-tags: ["ai", "rust", "cli"]
+tags: ["rust", "cli"]
 draft: false
 ---
 

@@ -191,3 +191,19 @@ a {
     }
   }
 }
+
+
+footer {
+  border-top: 1pt solid #000;
+  padding-top: 0.25rem;
+  margin: 1rem 0;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+
+  .links {
+    display: flex;
+    justify-content: right;
+    gap: 1rem;
+  }
+}

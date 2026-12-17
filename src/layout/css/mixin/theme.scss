@@ -26,6 +26,7 @@
     border: solid 1px rgba($--primary-text-color, 0.05);
   }
 
+  time.code:not(pre > time.code),
   code:not(pre > code) {
     background-color: $--primary-text-color;
     color: $--bg-color;
@@ -48,6 +49,8 @@
   figcaption { color: $--secondary-text-color; }
 
   blockquote {
-    border: thin solid $--primary-text-color;
+    background: $--bg-color;
+    background: rgba($--primary-text-color, 0.02);
+    border: thin solid rgba($--primary-text-color, 0.05);
   }
 }

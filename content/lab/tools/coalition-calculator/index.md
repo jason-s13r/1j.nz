@@ -1,7 +1,7 @@
 ---
 title: "Coalition calculator"
 date: 2026-10-20T02:54:11+00:00
-tags: ["tool", "react", "mmp"]
+tags: ["tool", "react", "mmp", "ai"]
 draft: false
 ---
 

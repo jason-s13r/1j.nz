@@ -83,6 +83,7 @@ td {
   padding: 0.4rem;
 }
 
+time.code,
 code {
   text-size-adjust: 100%;
   -ms-text-size-adjust: 100%;
@@ -90,6 +91,7 @@ code {
   -webkit-text-size-adjust: 100%;
 }
 
+time.code:not(pre > time.code),
 code:not(pre > code) {
   padding: 0.1em 0.2em;
   font-size: 90%;

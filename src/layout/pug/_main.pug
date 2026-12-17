@@ -6,6 +6,7 @@ html(lang="en")
     meta(name="viewport" content="width=device-width, initial-scale=1.0")
     link(rel="stylesheet" href="/src/layout/css/main.scss")
     link(rel="shortcut icon" type="image/x-icon" href="/static/favicon.ico")
+    link(rel="human-json" type="application/json" href="raw:/static/human.json")
     title
       block title
         |  &mdash; #{site.title}
@@ -24,11 +25,11 @@ html(lang="en")
           each link in site.nav
              a(href=link.url)= link.name
         if site.webring
-        .webring
-          span Webring:
-          a(href=site.webring.previous) Previous
-          a(href=site.webring.index) Index
-          a(href=site.webring.next) Next
+          .webring
+            span Webring:
+            a(href=site.webring.previous) Previous
+            a(href=site.webring.index) Index
+            a(href=site.webring.next) Next
         a(href="mailto:"+site.profile.email)= site.profile.email
         .social
           each link in site.profile.social
@@ -36,4 +37,10 @@ html(lang="en")
 
     main.page-content
       block main
+    
+    footer
+      span= site.profile.name
+      .links
+        each link in site.footer
+          a(href=link.url)= link.name
     block scripts

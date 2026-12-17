@@ -37,5 +37,11 @@
             "name": "Lab",
             "url": "/content/lab/index.pug"
         }
+    ],
+    "footer": [
+        {
+            "name": "AI Policy",
+            "url": "/content/ai-policy.pug"
+        }
     ]
 }

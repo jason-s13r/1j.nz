@@ -6,6 +6,9 @@
     "./src/core/parcel/paging.resolver.ts",
     "..."
   ],
+  "transformers": {
+    "raw:*": ["@parcel/transformer-raw"]
+  },
   "optimizers": {
     "*.html": [
       "./src/core/parcel/pretty-urls.optimizer.ts",

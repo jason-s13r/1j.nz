@@ -1,6 +1,7 @@
 const postUtils = require("./src/core/pug/posts");
 const pagingUtils = require("./src/core/pug/paging");
 const site = require('./site.json');
+const humans = require('./static/human.json');
 
 module.exports = {
   locals: {
@@ -12,5 +13,6 @@ module.exports = {
     getPosts: postUtils.getPosts,
     getSinglePost: postUtils.getSinglePost,
     getTags: postUtils.getTags,
+    humans: humans
   },
 };
